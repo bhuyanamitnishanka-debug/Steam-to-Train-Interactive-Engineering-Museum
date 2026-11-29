@@ -1,0 +1,6 @@
+{
+  "name": "Steam-to-Train: Interactive Engineering Museum",
+  "description": "An open-source interactive steam engineering museum, 4-stage thermodynamic simulator, blueprint archive, and innovation laboratory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
