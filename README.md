@@ -1,69 +1,95 @@
 # 🚂 Steam-to-Train: Interactive EdTech & Engineering-Innovation Module
 
-**Steam-to-Train** is an open-source, browser-native **EdTech and Engineering-Innovation Platform** that bridges foundational mechanical history with modern thermodynamic simulation, CAD product design, and decentralized contributor monetization. 
+**Steam-to-Train** is an open-source engineering-learning project connecting the history of steam power with interactive simulation, thermodynamic concepts, and engineering experimentation.
 
-Built on a zero-bloat, client-side architecture (`HTML5`, `CSS3`, `Vanilla JavaScript`, and `HTML5 Canvas`), this module demonstrates how complex mechanical systems—from early atmospheric steam pumps to high-pressure railway locomotives—can be simulated, analyzed, and iterated upon globally without heavy server infrastructure.
+> **Live site:** [Open the Steam-to-Train simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
+> **Source:** [GitHub repository](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
 
-### Why This Module Exists
-1. **Democratizing Mechanical Engineering:** Transforms static textbook diagrams into live, interactive physics simulations with multilingual accessibility (**English, Hindi, Odia**).
-2. **Open-Source Innovation Sandbox:** Equips engineers, coders, and CAD designers (**AutoCAD / SolidWorks**) with a multi-IDE playground, live telemetry CSV exports, and built-in `.webm` lab video recording to showcase and validate their engineering creativity.
-3. **Sustainable Creator Economy:** Operates on a transparent **Revenue-Share & B2B Licensing Model**, enabling independent engineers to earn directly from custom institutional deployments, R&D grants, and global sponsorships while driving lawful economic growth.
+## Why this project exists
 
-2. Proof of Concept (POC) Proposal Breakdown
+- **Make mechanical engineering more accessible:** Turn historical diagrams and principles into an interactive browser-based learning experience.
+- **Encourage open experimentation:** Give learners and contributors a place to explore simulations, telemetry, formulas, and CAD-related workflows.
+- **Explore sustainable development:** Consider institutional licensing, sponsored R&D, and contributor compensation as proposed ways to support the project.
 
-(Use this structured breakdown for technical evaluations, R&D applications, and investor decks)
+## What the proof of concept covers
 
-A. Problem Statement
+The project presents four stages of steam-engine development—atmospheric piston, separate condenser, high-pressure boiler, and locomotive drive—alongside an archive of engineering pioneers and a browser-based innovation lab.
 
-• Education Gap: Engineering students and independent innovators often lack access to expensive simulation software and high-end local hardware to visualize thermodynamic principles and mechanical kinematics.
-• Talent Underutilization: Skilled CAD designers and simulation developers lack open, stress-free platforms where their technical contributions directly translate into intellectual property recognition and revenue participation.
+### Core areas
 
-B. Proposed Technical Solution (The POC)
+1. **Kinematics and thermodynamics simulator** — Explore the four historical stages and inspect simulation outputs such as pressure, temperature, RPM, efficiency, and tractive force.
+2. **Pioneers and blueprints** — Learn about Savery, Newcomen, Watt, Trevithick, and Stephenson through historical context and conceptual engineering material.
+3. **Innovation lab** — Experiment with custom formulas and telemetry. CAD collaboration, advanced recording, and multi-IDE integrations are possible future extensions, not claims of currently implemented integrations.
+4. **Browser-first workstation concept** — The project aims to keep learning accessible on common hardware and support workflows across multiple displays.
 
-A lightweight, scalable Engineering-Innovation Module combining four integrated pillars:
-1. Interactive Kinematics & Thermodynamics Engine: Real-time HTML5 Canvas simulation modeling 4 historical evolutionary stages (Atmospheric Piston, Separate Condenser, High-Pressure Boiler, and Locomotive Drive) with live pressure, RPM, and efficiency telemetry.
-2. Pioneers & Conceptual Blueprint Archive: A structured historical repository documenting the engineering struggles, breakthroughs, and governing mathematical formulas of Savery, Newcomen, Watt, Trevithick, and Stephenson.
-3. Multi-Workflow Innovation Lab: A client-side code editor supporting modern AI-assisted development workflows (VS Code, Antigravity, Cursor, Claude-Code, Ollama, OpenAI Codex), paired with native MediaRecorder video capture and AutoCAD/SolidWorks contribution pipelines.
-4. Multi-Monitor One-CPU Architecture: Designed to run efficiently on single-CPU multi-monitor setups, separating 3D CAD modeling, live telemetry, and code execution to minimize hardware overhead.
+## Technology and implementation status
 
-C. Commercial & Economic Viability (Revenue Model)
+This repository's current web application is built with **React, TypeScript, Vite, Tailwind CSS, and browser APIs**. It is not currently a Vanilla JavaScript-only application. The client-side, browser-native approach is intended to keep the learning experience lightweight; individual capabilities and future integrations should be evaluated against the current code and roadmap.
 
-• B2B EdTech Licensing: Custom white-label deployments for engineering colleges, polytechnics, and STEM training academies.
-• Open-Source Revenue Sharing: Verified contributors receive direct revenue share from commercial module licenses and sponsored R&D bounties.
-• Portfolio Backbone for Clean-Tech Expansion: Serves as the live, validated software foundation supporting our proprietary Biogas-Ghati-Yantra Data Center CCHP (Combined Cooling, Heat, and Power) hardware initiative.
+The simulator includes interactive controls and live telemetry. Hindi and Odia accessibility, CAD contribution pipelines, native `.webm` lab recording, and external AI coding-tool integrations are roadmap concepts and should not be assumed available unless separately implemented and documented.
 
-3. Formal Letter to SelectUSA (Startup & R&D Inquiry)
+## Proposed sustainability model
 
-(Customize the bracketed fields [...] before sending via email or attaching to your SelectUSA Tech / Summit application)Subject: Founder Inquiry & Technical Portfolio Submission – Clean-Tech & Engineering-Innovation Startup Expansion to the United States
+The following are proposals for exploration, not existing guarantees or commitments:
+
+- **B2B EdTech licensing:** Potential white-label deployments for colleges, polytechnics, and STEM training programs.
+- **Contributor recognition and revenue sharing:** A possible transparent model for compensating eligible contributions to commercial deployments or sponsored R&D.
+- **Clean-tech portfolio connection:** The project is intended to complement the founder's separate Biogas-Ghati-Yantra CCHP data-center concept. That hardware concept is distinct from this software POC and requires independent engineering validation.
+
+## Formal SelectUSA inquiry letter (draft)
+
+*Customize the bracketed fields and independently verify all program details and technical claims before sending.*
+
+**Subject: Founder inquiry and technical portfolio submission — clean-tech and engineering-innovation startup expansion to the United States**
 
 Dear SelectUSA Team,
 
-I am writing to introduce my engineering-focused technology initiative and explore pathways for establishing and scaling our R&D and commercial operations in the United States through SelectUSA.
+I am writing to introduce my engineering-focused technology initiative and explore pathways for establishing and scaling research, development, and commercial operations in the United States through SelectUSA.
 
-As an independent founder and systems builder from Odisha, India, my work centers on solving real-world industrial, energy, and engineering challenges through practical, high-efficiency technology. Rather than seeking traditional employment, my objective is to establish a self-sustaining, lawful U.S. technology enterprise that creates high-value intellectual property, generates local employment, and contributes directly to U.S. economic development.
+As an independent founder and systems builder from Odisha, India, my work focuses on practical technology for industrial, energy, and engineering challenges. My objective is to build a lawful, sustainable technology enterprise that develops intellectual property, creates employment, and contributes to economic development.
 
-To demonstrate execution capability and technical depth, I have built a diverse portfolio backbone of 100+ software and engineering repositories, anchored by two core initiatives:
+My portfolio includes software and engineering projects, including these two initiatives:
 
-1. Public Proof of Concept – Steam-to-Train Engineering-Innovation Module:
-   An interactive, open-source mechanical simulation, CAD collaboration, and EdTech platform designed to democratize thermodynamic modeling and foster global engineering contributions under a transparent revenue-share ecosystem.
-   - Live Platform / Repository: [https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum/tree/main]
+1. **Public proof of concept — Steam-to-Train Engineering-Innovation Module:** An interactive mechanical-learning and simulation platform exploring thermodynamics, engineering history, and browser-based experimentation.
+   - Repository: [Steam-to-Train on GitHub](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
+   - Live site: [Steam-to-Train simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
+2. **Clean-tech R&D concept — Biogas-Ghati-Yantra trigeneration (CCHP) for data centers:** A proposed renewable-energy and thermal-recovery system combining biogas steam generation, mechanical water-pumping loops, and steam-driven absorption cooling. Its performance, safety, and feasibility require engineering validation.
 
-2. Proprietary Clean-Tech R&D – Biogas-Ghati-Yantra Trigeneration (CCHP) for Data Centers:
-   An integrated renewable energy and thermal-recovery system combining biogas steam generation, mechanical water-pumping loops, and steam-driven absorption chillers to reduce Power Usage Effectiveness (PUE) and cooling costs for edge and modular data centers.
+I am preparing further CAD assemblies and thermodynamic validation materials, and would welcome guidance on relevant SelectUSA Tech programs, U.S. R&D validation partnerships, and investment ecosystems aligned with clean energy and engineering software.
 
-We are currently preparing our 3D CAD assemblies and thermodynamic validation packages and are seeking guidance on SelectUSA Tech programs, U.S. R&D validation partnerships, and investment ecosystems aligned with clean energy and engineering software.
-
-Thank you for your time and consideration. I welcome the opportunity to share our technical documentation and discuss how our startup can contribute to the U.S. innovation economy.
+Thank you for your time and consideration. I would welcome the opportunity to share technical documentation and discuss how these initiatives may contribute to the U.S. innovation economy.
 
 Sincerely,
 
-[Amit Nishanka Bhuyan]
-Founder & Lead Systems Architect
-[bhuyanamitnishanka@gamil.com] | [8144125485]
- | [Https://www.linkedin.com/in/amit-nishanka-bhuyan-87176a41a]
-Location: Salipur, Odisha, India
+[Founder name]  
+[Title]  
+[Email] | [Phone] | [LinkedIn]  
+[City, State/Region, Country]
 
-4. Short Elevator Pitch (EdTech + Engineering-Innovation App)
+## 30-second elevator pitch
 
-(Use this 30-second pitch for LinkedIn, investor introductions, or application forms)
-"Steam-to-Train is an open-source EdTech and Engineering-Innovation platform that turns mechanical history into a live, interactive engineering sandbox. Built with zero server bloat, it lets students and engineers simulate real-time steam thermodynamics, inspect historical blueprints from Watt to Stephenson, and collaborate across AutoCAD, SolidWorks, and modern AI coding workflows. Powered by a transparent revenue-share model, it gives creators complete mental freedom to innovate, earn independently, and build scalable engineering solutions that drive real economic growth."
+> Steam-to-Train is an open-source engineering-learning platform that turns the history of steam power into an interactive browser-based sandbox. Learners can explore four stages of engine development, study pioneering engineers, and experiment with simulation controls and telemetry. The project is building toward a broader collaboration model connecting education, engineering workflows, and sustainable innovation.
+
+## Run locally
+
+Requires Node.js and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Create and preview a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## GitHub Pages
+
+The site is deployed from the `main` branch using GitHub Pages. In **Settings → Pages**, select **GitHub Actions** as the deployment source if it is not already enabled. Deployment runs are available in the repository's **Actions** tab.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `npm run build` before submitting changes and describe any unimplemented or experimental functionality accurately.

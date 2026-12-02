@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { BlueprintsView } from './components/BlueprintsView';
 import { Header } from './components/Header';
 import { InnovationLabView } from './components/InnovationLabView';
+import { PlatformOverview } from './components/PlatformOverview';
 import { PioneersView } from './components/PioneersView';
 import { QuizView } from './components/QuizView';
 import { SimulatorView } from './components/SimulatorView';
@@ -25,11 +26,8 @@ export default function App() {
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [exploded, setExploded] = useState<boolean>(false);
   const [energyFlow, setEnergyFlow] = useState<boolean>(true);
-  const [customFormula, setCustomFormula] = useState<CustomPhysicsFn | null>(
-    null
-  );
-  const [selectedBlueprintId, setSelectedBlueprintId] =
-    useState<string>('bp-watt');
+  const [customFormula, setCustomFormula] = useState<CustomPhysicsFn | null>(null);
+  const [selectedBlueprintId, setSelectedBlueprintId] = useState<string>('bp-watt');
   const [telemetryLog, setTelemetryLog] = useState<TelemetryPoint[]>([]);
 
   const startTimeRef = useRef<number>(Date.now());
@@ -39,62 +37,50 @@ export default function App() {
     [heat, water, currentStage, customFormula]
   );
 
-  // Sample telemetry every 500ms when simulation is running
-  const latestSampleRef = useRef({
-    currentStage,
-    heat,
-    water,
-    stats,
-    isPlaying,
-  });
+  // Sample telemetry every 500ms when simulation is running.
+  const latestSampleRef = useRef({ currentStage, heat, water, stats, isPlaying });
 
   useEffect(() => {
-    latestSampleRef.current = {
-      currentStage,
-      heat,
-      water,
-      stats,
-      isPlaying,
-    };
+    latestSampleRef.current = { currentStage, heat, water, stats, isPlaying };
   }, [currentStage, heat, water, stats, isPlaying]);
 
   useEffect(() => {
     const id = window.setInterval(() => {
-      const s = latestSampleRef.current;
-      if (!s.isPlaying) return;
+      const sample = latestSampleRef.current;
+      if (!sample.isPlaying) return;
       const point: TelemetryPoint = {
         timestamp: new Date().toISOString(),
         elapsedSec: Math.round((Date.now() - startTimeRef.current) / 1000),
-        stage: s.currentStage,
-        heat: s.heat,
-        water: s.water,
-        pressure: s.stats.pressure,
-        temperature: s.stats.temperature,
-        rpm: s.stats.rpm,
-        efficiency: s.stats.efficiency,
-        tractiveForce: s.stats.tractiveForce,
+        stage: sample.currentStage,
+        heat: sample.heat,
+        water: sample.water,
+        pressure: sample.stats.pressure,
+        temperature: sample.stats.temperature,
+        rpm: sample.stats.rpm,
+        efficiency: sample.stats.efficiency,
+        tractiveForce: sample.stats.tractiveForce,
       };
-      setTelemetryLog((prev) => [...prev.slice(-359), point]);
+      setTelemetryLog((previous) => [...previous.slice(-359), point]);
     }, 500);
 
     return () => window.clearInterval(id);
   }, []);
 
-  // Keyboard shortcuts: <- / -> stage, Space play/pause, E exploded view
+  // Keyboard shortcuts: ← / → stage, Space play/pause, E exploded view.
   useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      const tag = (e.target as HTMLElement | null)?.tagName;
+    const onKeyDown = (event: KeyboardEvent) => {
+      const tag = (event.target as HTMLElement | null)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
 
-      if (e.key === 'ArrowRight') {
-        setCurrentStage((prev) => (prev < 4 ? ((prev + 1) as StageId) : 1));
-      } else if (e.key === 'ArrowLeft') {
-        setCurrentStage((prev) => (prev > 1 ? ((prev - 1) as StageId) : 4));
-      } else if (e.key === ' ') {
-        e.preventDefault();
-        setIsPlaying((p) => !p);
-      } else if (e.key === 'e' || e.key === 'E') {
-        setExploded((ex) => !ex);
+      if (event.key === 'ArrowRight') {
+        setCurrentStage((previous) => (previous < 4 ? ((previous + 1) as StageId) : 1));
+      } else if (event.key === 'ArrowLeft') {
+        setCurrentStage((previous) => (previous > 1 ? ((previous - 1) as StageId) : 4));
+      } else if (event.key === ' ') {
+        event.preventDefault();
+        setIsPlaying((playing) => !playing);
+      } else if (event.key === 'e' || event.key === 'E') {
+        setExploded((isExploded) => !isExploded);
       }
     };
 
@@ -102,9 +88,7 @@ export default function App() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, []);
 
-  const handleManualVent = () => {
-    setHeat((prev) => Math.max(15, prev - 25));
-  };
+  const handleManualVent = () => setHeat((previous) => Math.max(15, previous - 25));
 
   const handleResetDefaults = () => {
     setHeat(55);
@@ -137,27 +121,30 @@ export default function App() {
 
       <main className="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
         {activeTab === 'simulator' && (
-          <SimulatorView
-            language={language}
-            currentStage={currentStage}
-            onSelectStage={setCurrentStage}
-            heat={heat}
-            onChangeHeat={setHeat}
-            water={water}
-            onChangeWater={setWater}
-            isPlaying={isPlaying}
-            onTogglePlay={() => setIsPlaying((p) => !p)}
-            exploded={exploded}
-            onToggleExploded={() => setExploded((ex) => !ex)}
-            energyFlow={energyFlow}
-            onToggleEnergyFlow={() => setEnergyFlow((ef) => !ef)}
-            onManualVent={handleManualVent}
-            onResetDefaults={handleResetDefaults}
-            stats={stats}
-            safety={safety}
-            hasCustomFormula={Boolean(customFormula)}
-            onResetCustomFormula={() => setCustomFormula(null)}
-          />
+          <>
+            <SimulatorView
+              language={language}
+              currentStage={currentStage}
+              onSelectStage={setCurrentStage}
+              heat={heat}
+              onChangeHeat={setHeat}
+              water={water}
+              onChangeWater={setWater}
+              isPlaying={isPlaying}
+              onTogglePlay={() => setIsPlaying((playing) => !playing)}
+              exploded={exploded}
+              onToggleExploded={() => setExploded((isExploded) => !isExploded)}
+              energyFlow={energyFlow}
+              onToggleEnergyFlow={() => setEnergyFlow((flow) => !flow)}
+              onManualVent={handleManualVent}
+              onResetDefaults={handleResetDefaults}
+              stats={stats}
+              safety={safety}
+              hasCustomFormula={Boolean(customFormula)}
+              onResetCustomFormula={() => setCustomFormula(null)}
+            />
+            <PlatformOverview />
+          </>
         )}
 
         {activeTab === 'pioneers' && (
@@ -179,10 +166,7 @@ export default function App() {
         )}
 
         {activeTab === 'quiz' && (
-          <QuizView
-            language={language}
-            onLoadStageInSimulator={handleLoadStageInSimulator}
-          />
+          <QuizView language={language} onLoadStageInSimulator={handleLoadStageInSimulator} />
         )}
 
         {activeTab === 'playground' && (
@@ -194,7 +178,7 @@ export default function App() {
             stats={stats}
             safety={safety}
             telemetryLog={telemetryLog}
-            onApplyCustomFormula={(fn) => setCustomFormula(() => fn)}
+            onApplyCustomFormula={(formula) => setCustomFormula(() => formula)}
             hasCustomFormula={Boolean(customFormula)}
           />
         )}
