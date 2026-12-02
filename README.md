@@ -5,9 +5,11 @@
 - **Live GitHub Pages site:** [Open the simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
 - **Source code:** [GitHub repository](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
 
+The simulator's **Project overview** section is designed to accompany this README: it summarizes current capabilities and roadmap concepts, while this document provides the fuller project, technical, and proposal context.
+
 ## Project overview
 
-The project explores four stages of steam-engine development—atmospheric piston, separate condenser, high-pressure boiler, and locomotive drive—alongside engineering pioneers, blueprint material, and a browser-based innovation lab. The simulator page includes an overview that separates the current proof-of-concept capabilities from proposed roadmap and business concepts.
+The project explores four stages of steam-engine development—atmospheric piston, separate condenser, high-pressure boiler, and locomotive drive—alongside engineering pioneers, blueprint material, and a browser-based innovation lab. The simulator page includes an expandable overview with project purpose, technology status, clean-tech portfolio context, and a short pitch.
 
 ## Available in this proof of concept
 

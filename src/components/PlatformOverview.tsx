@@ -11,7 +11,7 @@ const availableFeatures = [
     icon: Sparkles,
     title: 'Engineering learning workspace',
     description:
-      'Browse engineering pioneers and blueprints, try custom simulation formulas, and inspect the live telemetry collected by the running simulator.',
+      'Browse engineering pioneers and blueprints, try custom simulation formulas, take a quiz, and inspect live telemetry from the simulator.',
   },
 ];
 
@@ -20,13 +20,13 @@ const roadmapIdeas = [
     icon: Monitor,
     title: 'Broader access and workflows',
     description:
-      'Expanded Hindi and Odia support, CAD collaboration pipelines, lab video capture, and multi-monitor workflows are proposed directions—not claims of complete features.',
+      'Expanded Hindi and Odia support, CAD collaboration pipelines, lab video capture, and multi-monitor workflows are proposals—not claims of complete features.',
   },
   {
     icon: Handshake,
     title: 'Sustainable collaboration',
     description:
-      'Institutional licensing, sponsored R&D, and contributor revenue sharing are ideas for exploration. They are not current offers or guaranteed programs.',
+      'Institutional licensing, sponsored R&D, and contributor revenue sharing are concepts for exploration, not current offers or guaranteed programs.',
   },
 ];
 
@@ -64,8 +64,9 @@ export function PlatformOverview() {
         </h2>
         <p className="mt-3 max-w-3xl text-sm leading-6 text-[#B8C6D9] sm:text-base">
           Steam-to-Train connects mechanical history with an interactive
-          engineering-learning experience. Explore what is available in this
-          proof of concept and what remains a future direction.
+          engineering-learning experience. This overview follows the README:
+          what the proof of concept does today, what remains proposed, and the
+          broader project context.
         </p>
       </div>
 
@@ -80,7 +81,7 @@ export function PlatformOverview() {
         </div>
       </div>
 
-      <div>
+      <div className="border-b border-[#243654]">
         <h3 className="px-5 pt-5 text-xs font-semibold uppercase tracking-wider text-[#FBBF24] sm:px-6">
           Proposed roadmap and business concepts
         </h3>
@@ -91,11 +92,60 @@ export function PlatformOverview() {
         </div>
       </div>
 
+      <details className="group border-b border-[#243654] px-5 py-5 sm:px-8">
+        <summary className="cursor-pointer text-sm font-semibold text-[#7DD3FC] marker:text-[#7DD3FC]">
+          Read the project and proposal notes
+        </summary>
+        <div className="mt-5 grid gap-6 text-sm leading-6 text-[#B8C6D9] md:grid-cols-2">
+          <div>
+            <h3 className="font-semibold text-white">Purpose and problem</h3>
+            <p className="mt-2">
+              The project aims to make mechanical-engineering concepts easier
+              to explore through browser-based learning, simulation controls,
+              historical context, and accessible experimentation—without
+              requiring learners to install specialized desktop simulation
+              software for this proof of concept.
+            </p>
+            <h3 className="mt-5 font-semibold text-white">Technology today</h3>
+            <p className="mt-2">
+              The current application uses React, TypeScript, Vite, Tailwind
+              CSS, and browser APIs. It is not a Vanilla JavaScript-only app.
+              The simulator provides educational estimates, not validated
+              engineering design or safety certification.
+            </p>
+          </div>
+          <div>
+            <h3 className="font-semibold text-white">Clean-tech portfolio concept</h3>
+            <p className="mt-2">
+              The founder describes a separate Biogas-Ghati-Yantra CCHP data
+              center concept involving biogas steam generation, mechanical
+              water-pumping loops, and absorption cooling. It is distinct from
+              this software project and requires independent engineering,
+              performance, and safety validation.
+            </p>
+            <h3 className="mt-5 font-semibold text-white">SelectUSA inquiry draft</h3>
+            <p className="mt-2">
+              The README includes a customizable founder inquiry letter about
+              potential U.S. R&D partnerships and startup pathways. Verify
+              personal details, eligibility, and technical claims before use.
+            </p>
+          </div>
+          <blockquote className="border-l-2 border-[#38BDF8] pl-4 text-[#D4E1F0] md:col-span-2">
+            Steam-to-Train turns the history of steam power into an interactive
+            browser-based learning sandbox. Learners can explore four stages of
+            engine development, study pioneering engineers, and experiment
+            with simulation controls and telemetry.
+            <footer className="mt-2 text-xs text-[#8192AA]">30-second project pitch</footer>
+          </blockquote>
+        </div>
+      </details>
+
       <div className="flex flex-col gap-3 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <p className="max-w-3xl text-xs leading-5 text-[#8192AA]">
-          The simulator presents educational estimates, not engineering design
-          or safety certification. See the README for project details and the
-          full proposal context.
+          Roadmap, licensing, revenue-sharing, and clean-tech statements describe
+          proposals or separate concepts, not guaranteed services or validated
+          engineering outcomes. See the README for the full proposal letter and
+          project details.
         </p>
         <div className="flex flex-wrap gap-x-5 gap-y-2">
           <a
@@ -107,12 +157,12 @@ export function PlatformOverview() {
             Open live site <ArrowUpRight size={16} aria-hidden="true" />
           </a>
           <a
-            href="https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum"
+            href="https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum/blob/main/README.md"
             target="_blank"
             rel="noreferrer"
             className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-[#7DD3FC] transition hover:text-white"
           >
-            View repository <ArrowUpRight size={16} aria-hidden="true" />
+            Read full README <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
       </div>
