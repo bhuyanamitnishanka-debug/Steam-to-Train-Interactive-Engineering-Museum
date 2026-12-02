@@ -1,31 +1,52 @@
 import { ArrowUpRight, Cpu, Gauge, Handshake, Monitor, Sparkles } from 'lucide-react';
 
-const pillars = [
+const availableFeatures = [
   {
     icon: Gauge,
-    title: 'Interactive engineering learning',
+    title: 'Interactive steam-engine simulator',
     description:
-      'Explore four stages of steam-engine evolution through the simulator, with live pressure, temperature, RPM, efficiency, and tractive-force telemetry.',
+      'Explore four historical stages and adjust simulation controls. The app displays pressure, temperature, RPM, efficiency, and tractive-force estimates.',
   },
   {
     icon: Sparkles,
-    title: 'Innovation sandbox',
+    title: 'Engineering learning workspace',
     description:
-      'Connect mechanical concepts to experimentation, custom formulas, telemetry exports, and CAD-oriented contribution workflows.',
+      'Browse engineering pioneers and blueprints, try custom simulation formulas, and inspect the live telemetry collected by the running simulator.',
   },
+];
+
+const roadmapIdeas = [
   {
     icon: Monitor,
-    title: 'Accessible, browser-first design',
+    title: 'Broader access and workflows',
     description:
-      'A client-side learning experience intended to run on everyday computers and support learning across English, Hindi, and Odia.',
+      'Expanded Hindi and Odia support, CAD collaboration pipelines, lab video capture, and multi-monitor workflows are proposed directions—not claims of complete features.',
   },
   {
     icon: Handshake,
-    title: 'Open collaboration, sustainably',
+    title: 'Sustainable collaboration',
     description:
-      'The proposal explores institutional licensing, sponsored R&D, and contributor revenue sharing as possible paths to long-term sustainability.',
+      'Institutional licensing, sponsored R&D, and contributor revenue sharing are ideas for exploration. They are not current offers or guaranteed programs.',
   },
 ];
+
+function FeatureCard({
+  icon: Icon,
+  title,
+  description,
+}: {
+  icon: typeof Gauge;
+  title: string;
+  description: string;
+}) {
+  return (
+    <article className="bg-[#101b2b] p-5 sm:p-6">
+      <Icon className="mb-3 text-[#38BDF8]" size={20} aria-hidden="true" />
+      <h3 className="font-semibold text-white">{title}</h3>
+      <p className="mt-2 text-sm leading-6 text-[#A7B6CA]">{description}</p>
+    </article>
+  );
+}
 
 export function PlatformOverview() {
   return (
@@ -42,36 +63,58 @@ export function PlatformOverview() {
           From steam history to hands-on engineering
         </h2>
         <p className="mt-3 max-w-3xl text-sm leading-6 text-[#B8C6D9] sm:text-base">
-          Steam-to-Train brings mechanical history together with interactive
-          thermodynamics, simulation, and an open engineering-workflow concept.
-          Explore the simulator above, then discover the ideas behind the platform.
+          Steam-to-Train connects mechanical history with an interactive
+          engineering-learning experience. Explore what is available in this
+          proof of concept and what remains a future direction.
         </p>
       </div>
 
-      <div className="grid gap-px bg-[#243654] sm:grid-cols-2">
-        {pillars.map(({ icon: Icon, title, description }) => (
-          <article key={title} className="bg-[#101b2b] p-5 sm:p-6">
-            <Icon className="mb-3 text-[#38BDF8]" size={20} aria-hidden="true" />
-            <h3 className="font-semibold text-white">{title}</h3>
-            <p className="mt-2 text-sm leading-6 text-[#A7B6CA]">{description}</p>
-          </article>
-        ))}
+      <div className="border-b border-[#243654]">
+        <h3 className="px-5 pt-5 text-xs font-semibold uppercase tracking-wider text-[#7DD3FC] sm:px-6">
+          Available in this proof of concept
+        </h3>
+        <div className="grid gap-px bg-[#243654] pt-3 sm:grid-cols-2">
+          {availableFeatures.map((feature) => (
+            <FeatureCard key={feature.title} {...feature} />
+          ))}
+        </div>
+      </div>
+
+      <div>
+        <h3 className="px-5 pt-5 text-xs font-semibold uppercase tracking-wider text-[#FBBF24] sm:px-6">
+          Proposed roadmap and business concepts
+        </h3>
+        <div className="grid gap-px bg-[#243654] pt-3 sm:grid-cols-2">
+          {roadmapIdeas.map((feature) => (
+            <FeatureCard key={feature.title} {...feature} />
+          ))}
+        </div>
       </div>
 
       <div className="flex flex-col gap-3 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <p className="max-w-3xl text-xs leading-5 text-[#8192AA]">
-          Roadmap note: multilingual expansion, CAD collaboration pipelines,
-          lab video capture, and commercial licensing/revenue-sharing are
-          proposed directions and may require future development or validation.
+          The simulator presents educational estimates, not engineering design
+          or safety certification. See the README for project details and the
+          full proposal context.
         </p>
-        <a
-          href="https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum"
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-[#7DD3FC] transition hover:text-white"
-        >
-          View the open-source project <ArrowUpRight size={16} aria-hidden="true" />
-        </a>
+        <div className="flex flex-wrap gap-x-5 gap-y-2">
+          <a
+            href="https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-[#7DD3FC] transition hover:text-white"
+          >
+            Open live site <ArrowUpRight size={16} aria-hidden="true" />
+          </a>
+          <a
+            href="https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex shrink-0 items-center gap-2 text-sm font-medium text-[#7DD3FC] transition hover:text-white"
+          >
+            View repository <ArrowUpRight size={16} aria-hidden="true" />
+          </a>
+        </div>
       </div>
     </section>
   );

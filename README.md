@@ -1,44 +1,41 @@
 # 🚂 Steam-to-Train: Interactive EdTech & Engineering-Innovation Module
 
-**Steam-to-Train** is an open-source engineering-learning project connecting the history of steam power with interactive simulation, thermodynamic concepts, and engineering experimentation.
+**Steam-to-Train** is an open-source engineering-learning project connecting steam-power history with interactive simulation, thermodynamic concepts, and engineering experimentation.
 
-> **Live site:** [Open the Steam-to-Train simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
-> **Source:** [GitHub repository](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
+- **Live GitHub Pages site:** [Open the simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
+- **Source code:** [GitHub repository](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
 
-## Why this project exists
+## Project overview
 
-- **Make mechanical engineering more accessible:** Turn historical diagrams and principles into an interactive browser-based learning experience.
-- **Encourage open experimentation:** Give learners and contributors a place to explore simulations, telemetry, formulas, and CAD-related workflows.
-- **Explore sustainable development:** Consider institutional licensing, sponsored R&D, and contributor compensation as proposed ways to support the project.
+The project explores four stages of steam-engine development—atmospheric piston, separate condenser, high-pressure boiler, and locomotive drive—alongside engineering pioneers, blueprint material, and a browser-based innovation lab. The simulator page includes an overview that separates the current proof-of-concept capabilities from proposed roadmap and business concepts.
 
-## What the proof of concept covers
+## Available in this proof of concept
 
-The project presents four stages of steam-engine development—atmospheric piston, separate condenser, high-pressure boiler, and locomotive drive—alongside an archive of engineering pioneers and a browser-based innovation lab.
+- Interactive simulator controls for the four historical stages.
+- Educational simulation outputs, including pressure, temperature, RPM, efficiency, and tractive-force estimates.
+- Engineering pioneer and blueprint sections, plus a quiz.
+- Innovation lab with custom simulation formulas and live telemetry collection.
+- Browser-based React application that runs without a required application server.
 
-### Core areas
+These are educational simulations and estimates, not validated engineering design tools or safety certification.
 
-1. **Kinematics and thermodynamics simulator** — Explore the four historical stages and inspect simulation outputs such as pressure, temperature, RPM, efficiency, and tractive force.
-2. **Pioneers and blueprints** — Learn about Savery, Newcomen, Watt, Trevithick, and Stephenson through historical context and conceptual engineering material.
-3. **Innovation lab** — Experiment with custom formulas and telemetry. CAD collaboration, advanced recording, and multi-IDE integrations are possible future extensions, not claims of currently implemented integrations.
-4. **Browser-first workstation concept** — The project aims to keep learning accessible on common hardware and support workflows across multiple displays.
+## Proposed roadmap and concepts
+
+The following are proposed directions, not guarantees of current functionality, commercial availability, or funding:
+
+- Expanded Hindi and Odia localization.
+- CAD collaboration pipelines, native lab video capture, and broader multi-IDE workflows.
+- Multi-monitor learning and engineering workflows.
+- B2B/white-label educational licensing, sponsored R&D, and contributor revenue sharing.
+- A separate Biogas-Ghati-Yantra CCHP data-center concept. That hardware concept is distinct from this software project and requires independent engineering, performance, and safety validation.
 
 ## Technology and implementation status
 
-This repository's current web application is built with **React, TypeScript, Vite, Tailwind CSS, and browser APIs**. It is not currently a Vanilla JavaScript-only application. The client-side, browser-native approach is intended to keep the learning experience lightweight; individual capabilities and future integrations should be evaluated against the current code and roadmap.
+The current application is built with **React, TypeScript, Vite, Tailwind CSS, and browser APIs**. It is not a Vanilla JavaScript-only project. The browser-first design keeps the learning experience accessible without requiring a dedicated backend for the simulator itself. Feature status can change; consult the code and release history for the latest implementation details.
 
-The simulator includes interactive controls and live telemetry. Hindi and Odia accessibility, CAD contribution pipelines, native `.webm` lab recording, and external AI coding-tool integrations are roadmap concepts and should not be assumed available unless separately implemented and documented.
+## SelectUSA inquiry letter (draft)
 
-## Proposed sustainability model
-
-The following are proposals for exploration, not existing guarantees or commitments:
-
-- **B2B EdTech licensing:** Potential white-label deployments for colleges, polytechnics, and STEM training programs.
-- **Contributor recognition and revenue sharing:** A possible transparent model for compensating eligible contributions to commercial deployments or sponsored R&D.
-- **Clean-tech portfolio connection:** The project is intended to complement the founder's separate Biogas-Ghati-Yantra CCHP data-center concept. That hardware concept is distinct from this software POC and requires independent engineering validation.
-
-## Formal SelectUSA inquiry letter (draft)
-
-*Customize the bracketed fields and independently verify all program details and technical claims before sending.*
+*Draft for the founder to customize. Verify personal details, program eligibility, and all technical claims before sending.*
 
 **Subject: Founder inquiry and technical portfolio submission — clean-tech and engineering-innovation startup expansion to the United States**
 
@@ -86,10 +83,10 @@ npm run build
 npm run preview
 ```
 
-## GitHub Pages
+## GitHub Pages deployment
 
-The site is deployed from the `main` branch using GitHub Pages. In **Settings → Pages**, select **GitHub Actions** as the deployment source if it is not already enabled. Deployment runs are available in the repository's **Actions** tab.
+The live site is linked above. GitHub Pages deployment is managed through the repository's Actions workflow. In repository **Settings → Pages**, select **GitHub Actions** as the deployment source if it is not already enabled. Check the **Actions** tab for build and deployment status; changes appear on the live site after a successful deployment.
 
 ## Contributing
 
-Issues and pull requests are welcome. Please run `npm run build` before submitting changes and describe any unimplemented or experimental functionality accurately.
+Issues and pull requests are welcome. Run `npm run build` before submitting changes and describe experimental or unimplemented functionality accurately.
