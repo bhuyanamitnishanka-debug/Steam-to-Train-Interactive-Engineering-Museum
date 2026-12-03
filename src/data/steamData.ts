@@ -9,15 +9,14 @@ import {
   StageDefinition,
 } from '../types/steam';
 
-export const STAGES: StageDefinition[] = [
+export const BLUEPRINTS: BlueprintAsset[] = [
   {
-    id: 1,
-    year: 1712,
-    inventor: 'Thomas Newcomen',
-    shortTitle: {
-      en: 'Stage 1 · Atmospheric Piston (1712)',
-      hi: 'चरण 1 · वायुमंडलीय पिस्टन (1712)',
-      or: 'ପର୍ଯ୍ୟାୟ ୧ · ବାୟୁମଣ୍ଡଳୀୟ ପିଷ୍ଟନ୍ (୧୭୧୨)',
+    id: 'bp-watt',
+    pioneerId: 'watt',
+    drawingNo: 'WATT-SC-01',
+    scale: '1:25',
+    year: 1769,
+    imagePath: `${import.meta.env.BASE_URL}assets/aistudio/image_ed068c53.png`,
     },
     fullTitle: {
       en: 'Stage 1: Newcomen Atmospheric Engine (1712)',
