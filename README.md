@@ -1,9 +1,12 @@
 # 🚂 Steam-to-Train: Interactive EdTech & Engineering-Innovation Module
 
-**Steam-to-Train** is an open-source engineering-learning project connecting steam-power history with interactive simulation, thermodynamic concepts, and engineering experimentation.
+Steam-to-Train is an open-source engineering-learning project connecting steam-power history with interactive simulation, thermodynamic concepts, and engineering experimentation.
 
-- **Live GitHub Pages site:** [Open the simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
-- **Source code:** [GitHub repository](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
+* **Live GitHub Pages site:** [Open the simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
+* **Source code:** [GitHub repository](https://github.com)
+
+The simulator's Project overview section is designed to accompany this README: it summarizes current capabilities and roadmap concepts, while this document provides the fuller project, technical, and proposal context.
+
 
 The simulator's **Project overview** section is designed to accompany this README: it summarizes current capabilities and roadmap concepts, while this document provides the fuller project, technical, and proposal context.
 
