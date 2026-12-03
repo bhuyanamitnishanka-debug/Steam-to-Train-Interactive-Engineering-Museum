@@ -6,7 +6,8 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   base: '/Steam-to-Train-Interactive-Engineering-Museum/',
-})
+})  base: '/Steam-to-Train-Interactive-Engineering-Museum/',
+
 
 export default defineConfig(() => {
   return {
