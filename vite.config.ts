@@ -1,5 +1,6 @@
 
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vite'  base: '/Steam-to-Train-Interactive-Engineering-Museum/',
+
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
