@@ -2,11 +2,8 @@
 
 Steam-to-Train is an open-source engineering-learning project connecting steam-power history with interactive simulation, thermodynamic concepts, and engineering experimentation.
 
-* **Live GitHub Pages site:** [Open the simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
-* **Source code:** [GitHub repository](https://github.com)
-
-The simulator's Project overview section is designed to accompany this README: it summarizes current capabilities and roadmap concepts, while this document provides the fuller project, technical, and proposal context.
-
+- **Live GitHub Pages site:** [Open the simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
+- **Source code:** [GitHub repository](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
 
 The simulator's **Project overview** section is designed to accompany this README: it summarizes current capabilities and roadmap concepts, while this document provides the fuller project, technical, and proposal context.
 
@@ -90,7 +87,7 @@ npm run preview
 
 ## GitHub Pages deployment
 
-The live site is linked above. GitHub Pages deployment is managed through the repository's Actions workflow. In repository **Settings → Pages**, select **GitHub Actions** as the deployment source if it is not already enabled. Check the **Actions** tab for build and deployment status; changes appear on the live site after a successful deployment.
+The live site is linked above. GitHub Pages deployment is managed through the repository's Actions workflow. In repository **Settings → Pages**, select **GitHub Actions** as the deployment source if it is not already enabled. Check the Actions tab for build and deployment status; changes appear on the live site after a successful deployment.
 
 ## Contributing
 
