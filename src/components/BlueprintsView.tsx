@@ -10,7 +10,15 @@ interface BlueprintsViewProps {
   onSelectBlueprint: (id: string) => void;
   onLoadStageInSimulator: (stage: StageId) => void;
   onOpenQuiz: () => void;
-}
+}<img
+  src={`${import.meta.env.BASE_URL}assets/aistudio/image_67e20be1.png`}
+  alt="James Watt Keep the Cylinder Hot concept diagram"
+  referrerPolicy="no-referrer"
+  onError={() =>
+    setImgFailed((prev) => ({ ...prev, 'watt-concept': true }))
+  }
+  className="w-full max-w-[200px] rounded-md border border-[#243654]"
+/>
 
 const VectorBlueprintPlate: React.FC<{ type: NonNullable<BlueprintAsset['svgType']> }> = ({
   type,
