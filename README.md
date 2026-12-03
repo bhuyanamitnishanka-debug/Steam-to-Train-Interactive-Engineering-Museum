@@ -1,94 +1,68 @@
-# 🚂 Steam-to-Train: Interactive EdTech & Engineering-Innovation Module
 
-Steam-to-Train is an open-source engineering-learning project connecting steam-power history with interactive simulation, thermodynamic concepts, and engineering experimentation.
+# Steam-to-Train: Interactive Engineering Museum & Simulator
 
-- **Live GitHub Pages site:** [Open the simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
-- **Source code:** [GitHub repository](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
+**Steam-to-Train** is an open-source engineering-learning project connecting steam-power history with interactive browser-based simulation, thermodynamic concepts, and hands-on experimentation.
 
-The simulator's **Project overview** section is designed to accompany this README: it summarizes current capabilities and roadmap concepts, while this document provides the fuller project, technical, and proposal context.
+* **Live Simulator:** [Open on GitHub Pages](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
+* **Source Code:** [GitHub Repository](https://github.com)
 
-## Project overview
+---
 
-The project explores four stages of steam-engine development—atmospheric piston, separate condenser, high-pressure boiler, and locomotive drive—alongside engineering pioneers, blueprint material, and a browser-based innovation lab. The simulator page includes an expandable overview with project purpose, technology status, clean-tech portfolio context, and a short pitch.
+## Project Overview
 
-## Available in this proof of concept
+This application explores four key stages of steam-engine evolution—**atmospheric piston**, **separate condenser**, **high-pressure boiler**, and **locomotive drive**—alongside historical engineering pioneers, blueprint diagrams, and a browser-based innovation lab.
 
-- Interactive simulator controls for the four historical stages.
-- Educational simulation outputs, including pressure, temperature, RPM, efficiency, and tractive-force estimates.
-- Engineering pioneer and blueprint sections, plus a quiz.
-- Innovation lab with custom simulation formulas and live telemetry collection.
-- Browser-based React application that runs without a required application server.
+### Current Capabilities
+* **Interactive Stage Controls:** Adjust operating parameters across four historical steam-engine configurations.
+* **Real-Time Simulation Outputs:** View educational estimates for pressure, temperature, RPM, thermal efficiency, and tractive force.
+* **Pioneers, Blueprints & Quiz:** Explore historical engineering context, technical diagrams, and interactive knowledge checks.
+* **Browser-Based Innovation Lab:** Experiment with custom simulation formulas and live telemetry collection without requiring a backend server.
 
-These are educational simulations and estimates, not validated engineering design tools or safety certification.
+### Limitations
+* **Educational Use Only:** All simulation outputs are simplified educational models and estimates. They are **not** validated engineering design tools and do not provide safety certification.
 
-## Proposed roadmap and concepts
+---
 
-The following are proposed directions, not guarantees of current functionality, commercial availability, or funding:
+## Technology Stack
 
-- Expanded Hindi and Odia localization.
-- CAD collaboration pipelines, native lab video capture, and broader multi-IDE workflows.
-- Multi-monitor learning and engineering workflows.
-- B2B/white-label educational licensing, sponsored R&D, and contributor revenue sharing.
-- A separate Biogas-Ghati-Yantra CCHP data-center concept. That hardware concept is distinct from this software project and requires independent engineering, performance, and safety validation.
+* **Frontend:** React, TypeScript, Vite, Tailwind CSS
+* **Runtime:** Browser-native APIs (runs entirely client-side without a dedicated application server)
 
-## Technology and implementation status
+---
 
-The current application is built with **React, TypeScript, Vite, Tailwind CSS, and browser APIs**. It is not a Vanilla JavaScript-only project. The browser-first design keeps the learning experience accessible without requiring a dedicated backend for the simulator itself. Feature status can change; consult the code and release history for the latest implementation details.
+## Run Locally
 
-## SelectUSA inquiry letter (draft)
+Requires **Node.js** (v20+) and **npm**.
 
-*Draft for the founder to customize. Verify personal details, program eligibility, and all technical claims before sending.*
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-**Subject: Founder inquiry and technical portfolio submission — clean-tech and engineering-innovation startup expansion to the United States**
+2. **Start the local development server:**
+   ```bash
+   npm run dev
+   ```
 
-Dear SelectUSA Team,
+3. **Create and preview a production build:**
+   ```bash
+   npm run build
+   npm run preview
+   ```
 
-I am writing to introduce my engineering-focused technology initiative and explore pathways for establishing and scaling research, development, and commercial operations in the United States through SelectUSA.
+---
 
-As an independent founder and systems builder from Odisha, India, my work focuses on practical technology for industrial, energy, and engineering challenges. My objective is to build a lawful, sustainable technology enterprise that develops intellectual property, creates employment, and contributes to economic development.
+## Deployment Status
 
-My portfolio includes software and engineering projects, including these two initiatives:
+This repository deploys automatically to **GitHub Pages** via the **Build and Deploy Vite to Pages** GitHub Actions workflow (`.github/workflows/static.yml`) on every push to `main`.
 
-1. **Public proof of concept — Steam-to-Train Engineering-Innovation Module:** An interactive mechanical-learning and simulation platform exploring thermodynamics, engineering history, and browser-based experimentation.
-   - Repository: [Steam-to-Train on GitHub](https://github.com/bhuyanamitnishanka-debug/Steam-to-Train-Interactive-Engineering-Museum)
-   - Live site: [Steam-to-Train simulator](https://bhuyanamitnishanka-debug.github.io/Steam-to-Train-Interactive-Engineering-Museum/)
-2. **Clean-tech R&D concept — Biogas-Ghati-Yantra trigeneration (CCHP) for data centers:** A proposed renewable-energy and thermal-recovery system combining biogas steam generation, mechanical water-pumping loops, and steam-driven absorption cooling. Its performance, safety, and feasibility require engineering validation.
+* **Publishing Source:** **Settings → Pages → Source** set to **GitHub Actions**.
+* **Build Output:** Compiles the Vite application into `./dist` using Node.js 20.
 
-I am preparing further CAD assemblies and thermodynamic validation materials, and would welcome guidance on relevant SelectUSA Tech programs, U.S. R&D validation partnerships, and investment ecosystems aligned with clean energy and engineering software.
-
-Thank you for your time and consideration. I would welcome the opportunity to share technical documentation and discuss how these initiatives may contribute to the U.S. innovation economy.
-
-Sincerely,
-
-[Founder name]  
-[Title]  
-[Email] | [Phone] | [LinkedIn]  
-[City, State/Region, Country]
-
-## 30-second elevator pitch
-
-> Steam-to-Train is an open-source engineering-learning platform that turns the history of steam power into an interactive browser-based sandbox. Learners can explore four stages of engine development, study pioneering engineers, and experiment with simulation controls and telemetry. The project is building toward a broader collaboration model connecting education, engineering workflows, and sustainable innovation.
-
-## Run locally
-
-Requires Node.js and npm.
-
-```bash
-npm install
-npm run dev
-```
-
-Create and preview a production build:
-
-```bash
-npm run build
-npm run preview
-```
-
-## GitHub Pages deployment
-
-The live site is linked above. GitHub Pages deployment is managed through the repository's Actions workflow. In repository **Settings → Pages**, select **GitHub Actions** as the deployment source if it is not already enabled. Check the Actions tab for build and deployment status; changes appear on the live site after a successful deployment.
+---
 
 ## Contributing
 
-Issues and pull requests are welcome. Run `npm run build` before submitting changes and describe experimental or unimplemented functionality accurately.
+Issues and pull requests are welcome. Before submitting changes:
+1. Run `npm run build` locally to verify there are no TypeScript or bundling errors.
+2. Document any experimental features or educational limitations accurately.
