@@ -3,7 +3,13 @@ import { BookOpen, Code2, Cpu, Monitor, Wrench } from 'lucide-react';
 import { GLOSSARY_TERMS } from '../data/steamData';
 import { UI_TRANSLATIONS } from '../data/translations';
 import { Language } from '../types/steam';
-
+<img
+  src={`${import.meta.env.BASE_URL}assets/aistudio/image_501e8478.png`}
+  alt="Triple-Monitor One-CPU Engineering Workstation running CAD, Steam-to-Train Live Simulator, and source code"
+  referrerPolicy="no-referrer"
+  onError={() => setImgError(true)}
+  className="w-full h-full object-cover min-h-[260px]"
+/>
 interface WorkstationViewProps {
   language: Language;
 }
